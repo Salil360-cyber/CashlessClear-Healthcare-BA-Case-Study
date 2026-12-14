@@ -2,6 +2,8 @@
 
 > Business Analysis case study on **synthetic data**. Narmada Hospitals and all insurers are fictional.
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Business problem
 
 Insured patients in India often wait hours after the doctor says "you can go home", because the hospital and the insurer must finish the cashless claim first. IRDAI's Master Circular on Health Insurance (May 2024) asks insurers to decide cashless requests **within 1 hour** and give final discharge approval **within 3 hours**. As a Business Analyst at a 3-hospital group, the goal was to measure performance against these timelines, find **where the delay really sits**, and define requirement-backed fixes the hospital itself controls.
