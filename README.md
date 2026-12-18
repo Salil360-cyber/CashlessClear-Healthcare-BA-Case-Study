@@ -10,12 +10,12 @@ Insured patients in India often wait hours after the doctor says "you can go hom
 
 ## Key findings (12,000 cashless admissions, Jan-Jun 2026)
 
-1. Only **50.5%** of pre-authorisations were decided within 1 hour, and **66.8%** of final approvals came within 3 hours.
+1. Only **50.5%** of pre-authorisations were decided within 1 hour, and **66.8%** of final approvals came within 3 hours of the discharge file being sent.
 2. Patients waited **7.6 hours** from discharge order to exit. The **hospital's own file preparation took 2.85 hours (37.6%)**, almost as long as the insurer's approval (3.01 hours).
 3. Most queries ask for documents the hospital already has: **missing investigation reports** (1,602 of 4,149 pre-auth queries), **incomplete discharge summaries** and **missing bill breakups**. A discharge query nearly doubles the wait (**6.4 h → 12.0 h**).
 4. **2,508** patients were kept an **extra night**. When the discharge order is written after 15:00, **54.6%** stay another night, against **4.7%** for orders before noon.
 5. Claims handled by **PSU insurers through a TPA** meet the 3-hour timeline only **48.2%** of the time (standalone health insurers: **80.6%**).
-6. Retail-policy patients in single rooms lose **24.1%** of the bill to room-rent capping (others: 5.5%), usually learnt only at discharge.
+6. Room-rent capping hits **59.4%** of retail-policy single-room claims. When it hits, the patient loses **24.1%** of the bill (claims without capping: 5.5%), usually learnt only at discharge.
 
 ## Proposed solution
 
